@@ -1,0 +1,11 @@
+/* Rescisão Clara 2.0.0 — ajustes específicos; base compartilhada em /kit.css. */
+[data-kit="rescisao"] { --k: #6D28D9; --k2: #059669; --k-ink: color-mix(in srgb, var(--k) 72%, #0F172A); }
+[data-ct-theme="dark"][data-kit="rescisao"], [data-ct-theme="dark"] [data-kit="rescisao"] { --k-ink: color-mix(in srgb, var(--k) 60%, #FFFFFF); }
+.res-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.res-tile { background: var(--ct-surface-2, #F4F6F8); border: 1px solid var(--ct-border, rgba(15,23,42,.1)); border-radius: 12px; padding: 12px 14px; }
+.res-tile span { display: block; font-size: .8rem; color: var(--ct-muted, #475569); }
+.res-tile strong { display: block; font-size: 1.04rem; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.ans-big { font-size: clamp(1.7rem, 4.8vw, 2.2rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.12; font-variant-numeric: tabular-nums; color: var(--k-ink, var(--k)); margin: 0; }
+.ans-sub { margin: 0; font-size: .92rem; color: var(--ct-muted, #475569); }
+.tscroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tscroll table { min-width: 100%; }

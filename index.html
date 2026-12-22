@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="rescisao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Rescisão Trabalhista CLT e Aviso Prévio | Rescisão Clara</title>
+  <meta name="description" content="Calcule sua rescisão trabalhista CLT (sem justa causa, pedido de demissão ou acordo art. 484-A): saldo de salário, aviso prévio proporcional, 13º, férias + 1/3 e multa do FGTS.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Calculadora de Rescisão Trabalhista CLT | Rescisão Clara">
+  <meta property="og:description" content="Estime verbas rescisórias, multa do FGTS e dias de aviso prévio proporcional em segundos. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://ferramentasonline.site/rescisao/">
+  <link rel="canonical" href="https://ferramentasonline.site/rescisao/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/rescisao/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/rescisao/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/rescisao/visual.js?v=2.0.0" defer></script>
+  <script src="/rescisao/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Rescisão Clara",
+    "url": "https://ferramentasonline.site/rescisao/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de rescisão trabalhista CLT para estimar saldo de salário, aviso prévio proporcional, 13º, férias proporcionais + 1/3 e multa do FGTS.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/rescisao/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h10l4 4V19.5a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19.5V6A1.5 1.5 0 0 1 5.5 4.5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11h8M8 14.5h8M8 18h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Rescisão Clara</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Calculadora de Rescisão Trabalhista CLT</h1>
+    <p>Estime verbas rescisórias, multa do FGTS e aviso prévio proporcional sem cadastro.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Calculadora de rescisão trabalhista">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="rescisao" label="Modo de cálculo">
+        <option value="rescisao">Rescisão CLT</option>
+        <option value="aviso">Aviso prévio</option>
+      </ct-segmented>
+    </div>
+
+    <div class="split">
+      <form class="form" onsubmit="return false;" novalidate>
+        <div id="panel-rescisao">
+          <div class="row2">
+            <ct-field id="r-sal" label="Salário bruto (R$)" inputmode="decimal" autocomplete="off" placeholder="4000"></ct-field>
+            <ct-select id="r-tipo" label="Tipo de desligamento" value="sem_justa">
+              <option value="sem_justa">Sem justa causa</option>
+              <option value="pedido">Pedido de demissão</option>
+              <option value="acordo">Acordo (art. 484-A)</option>
+            </ct-select>
+          </div>
+          <div class="row2" style="margin-top:16px">
+            <ct-field id="r-dias" label="Dias trabalhados no mês" inputmode="numeric" autocomplete="off" placeholder="15"></ct-field>
+            <ct-field id="r-m13" label="Meses p/ 13º (0–12)" inputmode="numeric" autocomplete="off" placeholder="8"></ct-field>
+          </div>
+          <div class="row2" style="margin-top:16px">
+            <ct-field id="r-mfer" label="Meses férias prop. (0–12)" inputmode="numeric" autocomplete="off" placeholder="8"></ct-field>
+            <ct-field id="r-fgts" label="Saldo FGTS (R$, opcional)" inputmode="decimal" autocomplete="off" placeholder="8000"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-aviso" hidden>
+          <div class="row2">
+            <ct-field id="a-sal" label="Salário bruto (R$)" inputmode="decimal" autocomplete="off" placeholder="4000"></ct-field>
+            <ct-field id="a-anos" label="Anos completos na empresa" inputmode="numeric" autocomplete="off" placeholder="4"></ct-field>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="primary" raised>Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </form>
+
+      <div class="out" data-peek aria-live="polite">
+        <div id="fig" class="fig" aria-hidden="true"></div>
+        <p class="ans-big" id="res-main">—</p>
+        <p class="ans-sub" id="res-sub">Informe o salário bruto para estimar suas verbas rescisórias.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <p class="note">Simulação informativa de verbas CLT (com aviso indenizado base de 30 dias no modo rápido). Não substitui a conferência oficial do TRCT com RH, sindicato ou contador.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guides" id="guias">
+    <h2>Guias práticos sobre rescisão trabalhista</h2>
+    <div class="glist">
+      <a class="gcard" href="/rescisao/como-calcular-rescisao-trabalhista-sem-justa-causa/">
+        <h3>Como calcular rescisão trabalhista sem justa causa?</h3>
+        <p>Lista completa de direitos na demissão sem justa causa, prazo de 10 dias para pagamento e o que sofre desconto.</p>
+      </a>
+      <a class="gcard" href="/rescisao/o-que-recebe-quem-pede-demissao-clt/">
+        <h3>O que recebe quem pede demissão na CLT?</h3>
+        <p>Direitos mantidos e direitos perdidos ao pedir demissão, além da regra do aviso prévio de 30 dias.</p>
+      </a>
+      <a class="gcard" href="/rescisao/como-funciona-o-acordo-trabalhista-demissao-consensual/">
+        <h3>Como funciona o acordo trabalhista (demissão consensual — art. 484-A)?</h3>
+        <p>Metade do aviso prévio indenizado, multa de 20% do FGTS, saque de 80% do saldo e por que não dá seguro-desemprego.</p>
+      </a>
+      <a class="gcard" href="/rescisao/como-funciona-o-aviso-previo-proporcional-lei-12506/">
+        <h3>Como funciona o aviso prévio proporcional (Lei 12.506/2011)?</h3>
+        <p>Tabela de 30 a 90 dias por tempo de casa e como funciona o aviso trabalhado com redução de 2h ou 7 dias.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <p><strong>Rescisão Clara</strong> · Parte do <a href="/">Kit Claro — Ferramentas Online</a>. Cálculos no navegador, sem cadastro.</p>
+  <p class="links"><a href="/salario/">Salário Claro</a> · <a href="/ferias/">Férias Claras</a> · <a href="/prazo/">Prazo Claro</a> · <a href="/curriculo/">Currículo ATS</a></p>
+</div></footer>
+</body>
+</html>
