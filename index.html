@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Rescisão Trabalhista CLT e Aviso Prévio | Rescisão Clara</title>
-  <meta name="description" content="Calcule sua rescisão trabalhista CLT (sem justa causa, pedido de demissão ou acordo art. 484-A): saldo de salário, aviso prévio proporcional, 13º, férias + 1/3 e multa do FGTS.">
+  <title>Calculadora de Rescisão Trabalhista CLT: Simule Verbas</title>
+  <meta name="description" content="Estime verbas CLT em três modalidades: saldo, aviso, 13º, férias e multa do FGTS. Confira premissas; o resultado não substitui o TRCT oficial.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Rescisão Trabalhista CLT | Rescisão Clara">
-  <meta property="og:description" content="Estime verbas rescisórias, multa do FGTS e dias de aviso prévio proporcional em segundos. Grátis e sem cadastro.">
+  <meta property="og:title" content="Calculadora de Rescisão Trabalhista CLT: Simule Verbas">
+  <meta property="og:description" content="Estime verbas CLT em três modalidades: saldo, aviso, 13º, férias e multa do FGTS. Confira premissas; o resultado não substitui o TRCT oficial.">
   <meta property="og:url" content="https://ferramentasonline.site/rescisao/">
   <link rel="canonical" href="https://ferramentasonline.site/rescisao/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/rescisao/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/rescisao/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/rescisao/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Rescisão Clara — simulador trabalhista gratuito em ferramentasonline.site/rescisao/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/rescisao/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quais tipos de desligamento a calculadora considera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo rescisão, ela oferece sem justa causa, pedido de demissão e acordo do art. 484-A; há também um modo separado para estimar dias e valor do aviso prévio. A ferramenta não determina qual modalidade se aplica ao contrato."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso informar o saldo do FGTS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O campo é opcional, mas a estimativa da multa de 40% (sem justa causa) ou 20% (acordo) depende do saldo informado. Se deixar em branco, a tela considera saldo zero e a multa aparecerá como R$ 0,00; o app não consulta sua conta do FGTS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O valor calculado é o TRCT oficial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. É uma estimativa simplificada com salário, dias trabalhados, avos informados e, se preenchido, saldo do FGTS. Datas, verbas variáveis, regras individuais e outros itens podem alterar o valor; confira o termo com RH, sindicato ou profissional habilitado."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -136,6 +168,14 @@
       </a>
     </div>
   </section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre rescisão trabalhista</h2>
+  <div class="kc-faq-list">
+    <details><summary>Quais tipos de desligamento a calculadora considera?</summary><p>No modo rescisão, ela oferece sem justa causa, pedido de demissão e acordo do art. 484-A; há também um modo separado para estimar dias e valor do aviso prévio. A ferramenta não determina qual modalidade se aplica ao contrato.</p></details>
+    <details><summary>Preciso informar o saldo do FGTS?</summary><p>O campo é opcional, mas a estimativa da multa de 40% (sem justa causa) ou 20% (acordo) depende do saldo informado. Se deixar em branco, a tela considera saldo zero e a multa aparecerá como R$ 0,00; o app não consulta sua conta do FGTS.</p></details>
+    <details><summary>O valor calculado é o TRCT oficial?</summary><p>Não. É uma estimativa simplificada com salário, dias trabalhados, avos informados e, se preenchido, saldo do FGTS. Datas, verbas variáveis, regras individuais e outros itens podem alterar o valor; confira o termo com RH, sindicato ou profissional habilitado.</p></details>
+  </div>
+</section>
 </main>
 
 <footer class="bottom no-print"><div class="wrap">
